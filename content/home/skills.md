@@ -15,9 +15,9 @@ subtitle = ""
 # For available icons, see: https://sourcethemes.com/academic/docs/widgets/#icons
 
 [[feature]]
-  icon = "clipboard-list"
+  icon = "users"
   icon_pack = "fas"
-  name = "Experimental Design"
+  name = "Community Management"
   #description = "90%"
   
 [[feature]]
@@ -27,9 +27,9 @@ subtitle = ""
   #description = "100%"  
   
 [[feature]]
-  icon = "r-project"
-  icon_pack = "fab"
-  name = "R"
-  #description = "70%"
+  icon = "chalkboard-teacher"
+  icon_pack = "fas"
+  name = "Teaching"
+  #description = "80%"
 
 +++

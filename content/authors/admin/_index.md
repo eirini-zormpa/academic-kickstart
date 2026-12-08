@@ -10,11 +10,10 @@ authors:
 superuser: true
 
 # Role/position
-role: Quantitative Researcher & Scientific Community Manager
+role: Community Manager
 
 # Organizations/Affiliations
 organizations:
-- name: The Royal Society of Arts
 - name: Imperial College London
 
 # Short bio (displayed in user profile at end of posts)
@@ -23,9 +22,8 @@ bio: passionate about open source & reproducibility | research background in psy
 interests:
 - open research
 - reproducibility
-- open research infrastructure
+- high-performance computing
 - community management
-- psycholinguistics
 
 education:
   courses:
@@ -47,20 +45,13 @@ social:
 #- icon: envelope
 #  icon_pack: fas
 #  link: '#contact'  # For a direct email link, use "mailto:test@example.org".
-- icon: twitter
-  icon_pack: fab
-  link: https://twitter.com/eirini_zormpa
 - icon: google-scholar
   icon_pack: ai
   link: https://scholar.google.com/citations?user=mcKBYiQAAAAJ&hl=en&oi=ao
 - icon: github
   icon_pack: fab
   link: https://github.com/eirini-zormpa
-# Link to a PDF of your resume/CV from the About widget.
-# To enable, copy your resume/CV to `static/files/cv.pdf` and uncomment the lines below.
-#- icon: cv
-#  icon_pack: ai
-#  link: files/cv.pdf
+
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
 email: ""
@@ -72,10 +63,15 @@ email: ""
 #- Visitors
 ---
 
-I am currently splitting my time between **quantitative research** and **scientific community management**.
+I am currently working as a Scientific Community Manager at Imperial College London, specifically on the [DRIFT and CHARTED projects](https://drtp-skills.ac.uk/).
+Both projects are interested in training for research supporters who work in the areas of research data, software, and computing infrastructure.
+My work within **DRIFT** has emphasised mapping the HPC landscape in the UK to better target training to the research supporters who need it, especially those that do not come from a technical background.
+**CHARTED** administers flexible funds to make the training landscape easier to navigate for technical research supporters.
+DRIFT and CHARTED grew out of the [UNIVERSE-HPC project](https://www.universe-hpc.ac.uk/), on which I also worked.
+This is a project which aimed to define a training curriculum framework, spanning from undergraduate to continuing professional development level, for Research Software Engineers (RSEs) specializing in High-Performance Computing (HPC).
 
-I work as a Quantitative Researcher at the [Royal Society of Arts](https://www.thersa.org/), where I work on interventions that aim to enable people, places and the planet to flourish in harmony. As part of my role, I work on enhancing our digital infrastructure to enable open, reproducible, and collaborative research, for example by maintaining our [GitHub Organization](https://github.com/theRSAorg).
+My previous experience includes working as a Quantitative Researcher at the Royal Society of Arts, as a Community Manager at the Alan Turing Institute and as a Trainer on Research Data Management and Open Science at the Delft University of Technology in the Netherlands.
 
-I also work as a Scientific Community Manager at Imperial College London, specifically the [UNIVERSE-HPC project](https://www.universe-hpc.ac.uk/). The UNIVERSE-HPC project aims to define a training curriculum framework, spanning from undergraduate to continuing professional development level, for Research Software Engineers (RSEs) specializing in high performance computing (HPC).
-
-I previously completed a PhD Student at the the Psychology of Language department of the Max Planck Institute for Psycholinguistics in Nijmegen. In my PhD research, I studied how processes of language production and language comprehension affect memory, especially when combined into conversation. I investigated these topics using behavioural measures and eye-tracking methods, both in the lab and online, under the supervision of [Dr Laurel Brehm](https://linguistics.ucsb.edu/people/laurel-brehm) and [Professor Antje Meyer](https://www.mpi.nl/people/meyer-antje).
+Before becoming a research supporter, I completed a PhD at the the Psychology of Language department of the Max Planck Institute for Psycholinguistics.
+In my PhD research, I studied how processes of language production and language comprehension affect memory, especially when combined into conversation.
+I investigated these topics using behavioural measures and eye-tracking methods, both in the lab and online, under the supervision of [Dr Laurel Brehm](https://linguistics.ucsb.edu/people/laurel-brehm) and [Professor Antje Meyer](https://www.mpi.nl/people/meyer-antje).
